@@ -4,7 +4,7 @@
 
 # ORG Reading Room, public
 
-*The public shelf of the Octagon Religious Research Group: the decks, procedures and proposals ORG has chosen to share.*
+*The public shelf of ORG: the decks, procedures and proposals ORG has chosen to share.*
 
 ![Room](https://img.shields.io/badge/room-public_shelf-059669?style=flat-square)
 ![Allowlist](https://img.shields.io/badge/allowlist-proposed-064e3b?style=flat-square)
